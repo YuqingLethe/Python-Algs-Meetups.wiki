@@ -8,9 +8,11 @@ Welcome to the Python-Algs-Meetups wiki!
 1. Dateutil [DateUtil Repo](https://github.com/dateutil/dateutil)
 2. Pythonic Accumulator Generator
 [Accumulator Generator Repo URL](https://github.com/yth/pythonic_accumulator_generator)
-3. Pass by reference. [URL_to_this_repo](https://github.com/YuqingLethe/Python-Algs-Meetups/tree/master/pythonMeetups/20190123PassByReference)
+3. Pass by reference. 
 
-Please check repos
+Please check my own repo about sample code. They are pitfalls of this pass by reference tricks.
+ [URL_to_this_repo](https://github.com/YuqingLethe/Python-Algs-Meetups/tree/master/pythonMeetups/20190123PassByReference)
+Best way to avoid this? Use DEEPCOPY!
 
 | Memory Address | Data | Data points to |
 | ------ | ------ | ------|
